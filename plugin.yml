@@ -1,0 +1,8 @@
+name: BuildServerToolsPM
+author: Infernus101
+main: BuildServerToolsPM\Main
+version: 1.0.0
+api: [ 3.4.0, 4.0.0 ]
+description: Build Server Tools for PM
+depend:
+  - VanillaGenerator
